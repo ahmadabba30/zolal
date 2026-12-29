@@ -6,7 +6,7 @@ It works on left-to-right interfaces too, in Claude Code and other coding agents
 
 [توضیحات فارسی](#فارسی)
 
-![A Persian repair shop screen losing its gradients, emoji, badges and slogans step by step](assets/demo.gif)
+![A Persian stationery shop screen losing its gradients, emoji and badges, then switching to RTL with Persian digits, prices and dates](assets/demo.gif)
 
 ## Install
 
