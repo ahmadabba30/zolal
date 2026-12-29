@@ -1,0 +1,10 @@
+{
+  "name": "zolal",
+  "description": "Removes the AI-generated look from interfaces, with full Persian and RTL support",
+  "version": "1.0.0",
+  "author": { "name": "Ahmad", "url": "https://github.com/ahmadabba30" },
+  "homepage": "https://github.com/ahmadabba30/zolal",
+  "repository": "https://github.com/ahmadabba30/zolal",
+  "license": "MIT",
+  "keywords": ["ui", "design", "rtl", "persian", "farsi", "accessibility"]
+}

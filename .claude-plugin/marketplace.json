@@ -1,0 +1,12 @@
+{
+  "name": "zolal-marketplace",
+  "description": "Zolal, a UI cleanup skill with Persian and RTL support",
+  "owner": { "name": "Ahmad" },
+  "plugins": [
+    {
+      "name": "zolal",
+      "source": "./",
+      "description": "Removes the AI-generated look from interfaces, with full Persian and RTL support"
+    }
+  ]
+}
