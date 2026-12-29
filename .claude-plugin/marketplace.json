@@ -1,12 +1,14 @@
 {
   "name": "zolal-marketplace",
-  "description": "Zolal, a UI cleanup skill with Persian and RTL support",
-  "owner": { "name": "Ahmad" },
+  "description": "Zolal, UI cleanup for Persian and RTL products",
+  "owner": {
+    "name": "Ahmad"
+  },
   "plugins": [
     {
       "name": "zolal",
       "source": "./",
-      "description": "Removes the AI-generated look from interfaces, with full Persian and RTL support"
+      "description": "UI cleanup for Persian and RTL products: removes the AI-generated look, then fixes direction, digits, dates and Persian text"
     }
   ]
 }

@@ -34,7 +34,7 @@ One test decides every case: **does this element help the user act, decide or fi
 
 ## Clean
 
-1. **Look.** Render the screen at 1440 and 375 wide. Include loading, empty, error, one item, very long text, and light and dark if both exist. If you cannot render, say so in the report.
+1. **Look.** Render the screen at 1440 and 375 wide. Include loading, empty, error, one item, very long text, and light and dark if both exist. Then put the main screens side by side, because some faults only show between them. If you cannot render, say so in the report.
 2. **Scan.** Run the script, then go through `rules.md` group by group. Record each hit as rule code, file and line, and what is wrong.
 3. **Size the job.** Count the groups with real problems. Four or more: full pass. One to three: fix only those groups. None: say the screen is fine and stop.
 4. **Fix in this order,** so nothing is aligned and then deleted: delete, words, hierarchy, grouping and alignment, color and surface, type and icons, behavior and states.

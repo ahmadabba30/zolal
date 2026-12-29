@@ -1,6 +1,8 @@
 # Zolal
 
-A skill for Claude Code and other coding agents that removes the AI-generated look from interfaces and keeps it out. It also covers Persian and right-to-left layouts in depth. *Zolal* (زلال) is Persian for "clear", the way water is clear.
+A UI cleanup skill built for Persian and right-to-left products. It removes the AI-generated look from an interface, then fixes what most cleanup tools never check: mirrored layouts, digits, toman and rial, Jalali dates, half-spaces and mixed-direction text.
+
+It works on left-to-right interfaces too, in Claude Code and other coding agents. *Zolal* (زلال) is Persian for "clear", the way water is clear.
 
 [توضیحات فارسی](#فارسی)
 
@@ -42,7 +44,7 @@ The original is on the right, the cleaned screen on the left.
 
 ## What it covers
 
-71 rules in six groups:
+74 rules in six groups, 15 of them for Persian and RTL:
 
 | Code | Group | Examples |
 |---|---|---|
@@ -90,6 +92,10 @@ Each result is a lead, not a verdict. Check it on the screen.
 - A skill advises the agent and guarantees nothing, so review the result
 - The scanner reads text patterns and cannot see layout problems
 
+## Credits
+
+Many of the rule topics come from [gokhan](https://x.com/gkurttech)'s video series "How to unslop your UI", parts [1](https://x.com/gkurttech/status/2136014514784989589), [2](https://x.com/gkurttech/status/2136422260567314558), [3](https://x.com/gkurttech/status/2137095387035128179), [4](https://x.com/gkurttech/status/2137453999968153607) and [5](https://x.com/gkurttech/status/2137800281685471526). [una/unslop-ui](https://github.com/una/unslop-ui) and [heydamir/unslop](https://github.com/heydamir/unslop) also gave ideas. The Persian and RTL rules, the wording, the checks and the scanner were written for Zolal.
+
 ## Contributing and license
 
 [Contributing](CONTRIBUTING.md), [changelog](CHANGELOG.md), [MIT license](LICENSE)
@@ -100,7 +106,9 @@ Each result is a lead, not a verdict. Check it on the screen.
 
 ## فارسی
 
-یه Skill برای Claude Code و بقیهٔ ایجنت‌های کدنویس که نمی‌ذاره UIت شبیه کار AI بشه. فارسی و RTL هم حالیشه.
+یه Skill برای UIهای فارسی و RTL. ظاهر «کار AI» رو پاک می‌کنه، بعد می‌ره سراغ چیزایی که بقیه چک نمی‌کنن: جهت صفحه، رقم، تومان و ریال، تاریخ شمسی، نیم‌فاصله و متن قاطی فارسی و انگلیسی.
+
+برای UI انگلیسی هم کار می‌کنه، تو Claude Code و بقیهٔ ایجنت‌های کدنویس.
 
 ### نصب
 
@@ -138,7 +146,7 @@ npx skills add ahmadabba30/zolal
 
 ### توش چیه؟
 
-۷۱ قاعده تو شش گروه:
+۷۴ قاعده تو شش گروه که ۱۵ تاش مخصوص فارسی و RTLه:
 
 | کد | گروه | نمونه |
 |---|---|---|
@@ -189,6 +197,10 @@ python3 skills/zolal/scripts/scan.py src/
 - نسخهٔ اوله و هنوز مجموعهٔ تست خودکار نداره
 - اسکیل برای ایجنت حکم توصیه رو داره، تضمین نیست. خروجی رو خودت هم نگاه کن
 - اسکنر فقط الگوهای متنی رو می‌بینه و ایرادهای چیدمان رو نمی‌فهمه
+
+### منبع
+
+خیلی از موضوع قاعده‌ها از سری ویدیویی «How to unslop your UI» کار [gokhan](https://x.com/gkurttech) میاد. از [una/unslop-ui](https://github.com/una/unslop-ui) و [heydamir/unslop](https://github.com/heydamir/unslop) هم ایده گرفتم. قاعده‌های فارسی و RTL، متن‌ها، روش‌های چک و اسکنر برای زلال نوشته شدن.
 
 ### مشارکت و لایسنس
 

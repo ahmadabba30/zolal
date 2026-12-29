@@ -28,7 +28,7 @@ Text should sound like someone who works there.
 |---|---|---|---|---|
 | W1 | Slogan or greeting as a page title | The page name, or the useful fact: "4 repairs today" | Could the title sit on another product? | First run, once |
 | W2 | Hype: seamless, smart, effortless, next-level | Say what it does | Remove the adjective. If nothing changes, leave it out |  |
-| W3 | "Something went wrong" | What failed, the cause if the system knows it, and the next step | Trigger the error | No detail is safe to show: still give the next step |
+| W3 | "Something went wrong" | What failed, the cause if the system knows it, and the next step | Trigger the error | The cause is unknown: say what is still safe, such as "Not sent. Your message is kept as a draft", and give the next step |
 | W4 | Submit, OK, Confirm | Verb plus object | Read the button alone, out of context | Cancel and Close |
 | W5 | Enum values and internal names on screen | The word customers use | Look for snake case, capitals and service names | A developer tool that needs the raw value |
 | W6 | One kind of value in several formats | One format each for date, time, money and unit | List every date and price in the product | Quoted material |
@@ -36,6 +36,7 @@ Text should sound like someone who works there.
 | W8 | Two tones on one product: formal here, chatty there | Pick one form of address and hold it | Read all strings in one list |  |
 | W9 | Invented numbers, ratings, quotes or logos | Real data, or a marked empty slot | Ask where each claim comes from |  |
 | W10 | Sample data that is too perfect: short names, round prices, always three items | Use real or realistic data, with the longest name, zero items and an ugly number | Swap in the messiest real record | |
+| W11 | Unusual characters used as decoration: ¶, §, long dashes, trailing dots | Plain punctuation, or two sentences | Search strings for characters nobody would type | They carry their normal meaning, as in a range or a minus sign |
 
 ## L. Layout
 
@@ -47,7 +48,7 @@ Order comes from distance and edges, not from more boxes.
 | L2 | Edges a few pixels apart | One start edge and one end edge per column | Measure with `getBoundingClientRect` | Optical centering inside a control |
 | L3 | The same gap everywhere | Gaps between groups at least twice the gaps inside them | Blur the screenshot. Do groups still show? |  |
 | L4 | Actions gathered far from their subject | Each control beside what it changes | Draw a line from button to target | Bulk actions on a selection |
-| L5 | Amounts that do not line up | End edge, same decimals, same unit | Scan the column from top to bottom |  |
+| L5 | Amounts that do not line up | End edge, same decimals, same unit | Scan the column from top to bottom | Phone, order and card numbers, which are names and not amounts |
 | L6 | Inner corners that ignore the outer ones | Inner radius = outer radius minus the padding between them | Zoom into a card corner | Pills |
 | L7 | Page width changes between tabs | One container | Switch tabs and watch the edges | Reading pages and full-width canvases |
 | L8 | Text squeezed while space is free | Give the text the width, let the control stack | Test at 375 and with the longest real string |  |
@@ -55,6 +56,7 @@ Order comes from distance and edges, not from more boxes.
 | L10 | Cards or rows in one list where the price or button sits at a different height each time | Give each part a fixed place, clamp long text, pin the price and action to the end | Mix the shortest and the longest item in one row | Masonry galleries |
 | L11 | Scroll inside scroll, or a panel that scrolls both ways | Let the page scroll. If a panel must, use one axis and show a cut-off item at the edge | Scroll with the pointer over every panel | Chat, logs, code, wide tables |
 | L12 | A phone screen that is the desktop squeezed | Decide what the phone user needs first, then hide, move or pin the rest | Do the main task with one thumb at 375 | |
+| L13 | Screens that could come from different apps: titles, row heights, button shapes, capitals | Settle each one once and apply it to every screen | Put the main screens side by side in one image | A separate product, such as an admin area |
 
 ## I. Identity
 
@@ -85,7 +87,7 @@ What a screenshot does not show.
 | B4 | No hover, press or focus feedback | A quiet fill, and a visible focus ring | Use the page with the keyboard only |  |
 | B5 | Spinner, then blocks, then content | One skeleton in the final shape | Slow the network down | Very short waits: show nothing |
 | B6 | Empty state shown while loading or after a failure | Three separate states: loading, empty, failed | Block the request and look |  |
-| B7 | Filters, tabs and sorting lost on refresh | Keep them in the URL, never private data | Set a filter and reload | Temporary choices |
+| B7 | Filters, tabs and sorting lost on refresh | Keep them in the URL, never private data | Set a filter and reload | Temporary choices. A native app has no URL, so restore the last view |
 | B8 | Toast for what is already visible | Let the control be the feedback | Do the action. Did the screen already answer? | The result is elsewhere, late or can be undone |
 | B9 | Everything fades in, scales or counts up | Move only in response to the user, respect reduced motion | Scroll fast from top to bottom | One planned moment |
 | B10 | Two versions of one component | Use the shared one | Put similar screens side by side |  |
@@ -94,6 +96,7 @@ What a screenshot does not show.
 | B13 | Buttons with one look for every state | Rest, hover, pressed, focus, disabled, loading. Keep the width while loading and block a second submit | Press twice quickly on a slow network | |
 | B14 | Risky action with no warning of its effect, or a bare "Are you sure?" | Say what will happen and to how many items. Offer undo when it is possible | Read the button and dialog without the page behind them | Low-cost actions that can be undone |
 | B15 | State shown by color alone | Add text or a shape | View the screen in grayscale | |
+| B16 | Heavy default scrollbar that pushes the content when it appears | `scrollbar-width: thin` and `scrollbar-gutter: stable` | Switch between a short page and a long one | Never hide it where people need to know there is more |
 
 ## When rules collide
 
