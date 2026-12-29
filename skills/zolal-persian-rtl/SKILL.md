@@ -1,10 +1,10 @@
 ---
-name: zolal
-description: Remove the AI-generated look from a UI and keep it out, with full Persian and RTL support. Use when building, restyling, reviewing or cleaning up any screen, page, dashboard, form or chart, when a UI looks generic, busy or AI-made, or when asked to unslop, deslop, clean, "تمیزش کن", "زلالش کن" or "شبیه AI نباشه".
+name: zolal-persian-rtl
+description: Persian (Farsi) and RTL UI cleanup. Remove the AI-generated look from a UI, then fix right-to-left layout, Persian digits, dates and text. Works on LTR screens too. Use when building, restyling, reviewing or cleaning up any screen, page, dashboard, form or chart, when a UI looks generic, busy or AI-made, or when asked to unslop, deslop, clean, "تمیزش کن", "زلالش کن" or "شبیه AI نباشه".
 license: MIT
 ---
 
-# Zolal (زلال)
+# Zolal (زلال): Persian and RTL UI cleanup
 
 Zolal means clear, the way water is clear. The job is to take out what clouds a screen until only the product is left.
 

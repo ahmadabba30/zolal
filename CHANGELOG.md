@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.0 (2026-12-29)
+
+- The skill is now called `zolal-persian-rtl`, so it turns up in searches for Persian and RTL. With the plugin, call it with `/zolal:zolal-persian-rtl`. The repo, the plugin name and the install commands are the same
+- "Persian (Farsi) and RTL" now opens every description
+
 ## 1.2.0 (2026-12-29)
 
 - Four new rules: table values that wrap (L14), red delete links (B17), `dir="auto"` on table cells (P16), search across ی/ي, ک/ك and the half-space (P17)

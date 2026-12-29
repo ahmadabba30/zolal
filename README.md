@@ -1,10 +1,10 @@
-# Zolal
+# Zolal: Persian (Farsi) and RTL UI skill
 
 A UI cleanup skill built for Persian and right-to-left products. It removes the AI-generated look from an interface, then fixes the Persian side: layout direction, digits, toman and rial, Jalali dates, inputs that reject Persian digits, search that misses Arabic letters, half-spaces and ezafe spelling.
 
 It works on left-to-right interfaces too, in Claude Code and other coding agents. *Zolal* (زلال) is Persian for "clear", the way water is clear.
 
-[توضیحات فارسی](#فارسی)
+[توضیحات فارسی](#persian)
 
 ![A Persian stationery shop screen losing its gradients, emoji and badges, then switching to RTL with Persian digits, prices and dates](assets/demo.gif)
 
@@ -23,7 +23,7 @@ It works on left-to-right interfaces too, in Claude Code and other coding agents
 npx skills add ahmadabba30/zolal
 ```
 
-**By hand:** copy `skills/zolal` into your project's `.claude/skills/` folder.
+**By hand:** copy `skills/zolal-persian-rtl` into your project's `.claude/skills/` folder.
 
 ## Use
 
@@ -34,7 +34,7 @@ Ask in your own words, in English or Persian:
 - "Build this dashboard, then check it with zolal"
 - "Fix only the copy"
 
-With the plugin installed, you can also call it directly with `/zolal:zolal`.
+With the plugin installed, you can also call it directly with `/zolal:zolal-persian-rtl`.
 
 ## Before and after
 
@@ -59,8 +59,8 @@ Every rule names the problem and the fix. Most also say how to check it and when
 
 > **C5** Badge on every row. Mark the exception only. If more than a third of rows have it, it is not an exception.
 
-- [All general rules](skills/zolal/references/rules.md)
-- [Persian and RTL rules](skills/zolal/references/rtl-fa.md)
+- [All general rules](skills/zolal-persian-rtl/references/rules.md)
+- [Persian and RTL rules](skills/zolal-persian-rtl/references/rtl-fa.md)
 
 ## How it works
 
@@ -81,7 +81,7 @@ Every rule names the problem and the fix. Most also say how to check it and when
 `scan.py` points to likely spots in code. It only reads files and needs nothing but Python 3.
 
 ```bash
-python3 skills/zolal/scripts/scan.py src/
+python3 skills/zolal-persian-rtl/scripts/scan.py src/
 ```
 
 Each result is a lead, not a verdict. Check it on the screen.
@@ -102,9 +102,11 @@ Many of the rule topics come from [gokhan](https://x.com/gkurttech)'s video seri
 
 ---
 
+<a id="persian"></a>
+
 <div dir="rtl">
 
-## فارسی
+## زلال، Skill فارسی و راست‌چین (RTL)
 
 یه Skill برای UIهای فارسی و RTL. ظاهر «کار AI» رو پاک می‌کنه، بعد فارسیش رو درست می‌کنه: جهت صفحه، رقم، تومان و ریال، تاریخ شمسی، فیلدی که رقم فارسی قبول نمی‌کنه، جست‌وجویی که «ي» و «ی» رو یکی نمی‌بینه، نیم‌فاصله و هکسره.
 
@@ -133,7 +135,7 @@ npx skills add ahmadabba30/zolal
 
 <div dir="rtl">
 
-**دستی:** پوشهٔ <code dir="ltr">skills/zolal</code> رو بنداز تو <code dir="ltr">.claude/skills/</code> پروژه‌ت.
+**دستی:** پوشهٔ <code dir="ltr">skills/zolal-persian-rtl</code> رو بنداز تو <code dir="ltr">.claude/skills/</code> پروژه‌ت.
 
 ### چی بهش بگم؟
 
@@ -142,7 +144,7 @@ npx skills add ahmadabba30/zolal
 - «این داشبورد رو بساز، آخرش هم با زلال چک کن»
 - «فقط متنا رو درست کن»
 
-اگه پلاگینش رو نصب کردی، با <code dir="ltr">/zolal:zolal</code> هم مستقیم صداش می‌زنی.
+اگه پلاگینش رو نصب کردی، با <code dir="ltr">/zolal:zolal-persian-rtl</code> هم مستقیم صداش می‌زنی.
 
 ### توش چیه؟
 
@@ -161,8 +163,8 @@ npx skills add ahmadabba30/zolal
 
 > قاعدهٔ **C5**: همهٔ ردیف‌ها Badge دارن. فقط استثنا رو علامت بزن. اگه بیشتر از یک‌سوم ردیف‌ها دارنش، دیگه استثنا نیست.
 
-- [همهٔ قاعده‌ها](skills/zolal/references/rules.md)
-- [قاعده‌های فارسی و RTL](skills/zolal/references/rtl-fa.md)
+- [همهٔ قاعده‌ها](skills/zolal-persian-rtl/references/rules.md)
+- [قاعده‌های فارسی و RTL](skills/zolal-persian-rtl/references/rtl-fa.md)
 
 ### چطور کار می‌کنه؟
 
@@ -185,7 +187,7 @@ npx skills add ahmadabba30/zolal
 </div>
 
 ```bash
-python3 skills/zolal/scripts/scan.py src/
+python3 skills/zolal-persian-rtl/scripts/scan.py src/
 ```
 
 <div dir="rtl">

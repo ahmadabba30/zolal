@@ -1,6 +1,6 @@
 {
   "name": "zolal-marketplace",
-  "description": "Zolal, UI cleanup for Persian and RTL products",
+  "description": "Zolal, a Persian (Farsi) and RTL UI cleanup skill",
   "owner": {
     "name": "Ahmad"
   },
@@ -8,7 +8,18 @@
     {
       "name": "zolal",
       "source": "./",
-      "description": "UI cleanup for Persian and RTL products: removes the AI-generated look, then fixes direction, digits, dates and Persian text"
+      "description": "Persian (Farsi) and RTL UI cleanup skill: removes the AI-generated look, then fixes right-to-left layout, digits, dates and Persian text",
+      "keywords": [
+        "persian",
+        "farsi",
+        "rtl",
+        "right-to-left",
+        "arabic",
+        "ui",
+        "design",
+        "ui-cleanup",
+        "accessibility"
+      ]
     }
   ]
 }
