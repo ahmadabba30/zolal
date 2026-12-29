@@ -15,9 +15,9 @@ Add before and after screenshots. A rule that is only taste and cannot be checke
 
 ## Where things live
 
-- General rules: `skills/zolal/references/rules.md`
-- Persian and RTL rules: `skills/zolal/references/rtl-fa.md`
-- Scanner patterns: `skills/zolal/scripts/scan.py`
+- General rules: `skills/zolal-persian-rtl/references/rules.md`
+- Persian and RTL rules: `skills/zolal-persian-rtl/references/rtl-fa.md`
+- Scanner patterns: `skills/zolal-persian-rtl/scripts/scan.py`
 
 Append new rules to the end of their group. Never renumber existing ones.
 
@@ -42,9 +42,9 @@ Append new rules to the end of their group. Never renumber existing ones.
 
 ### جای فایل‌ها
 
-- قاعده‌های عمومی: `skills/zolal/references/rules.md`
-- قاعده‌های فارسی و RTL: `skills/zolal/references/rtl-fa.md`
-- الگوهای اسکنر: `skills/zolal/scripts/scan.py`
+- قاعده‌های عمومی: `skills/zolal-persian-rtl/references/rules.md`
+- قاعده‌های فارسی و RTL: `skills/zolal-persian-rtl/references/rtl-fa.md`
+- الگوهای اسکنر: `skills/zolal-persian-rtl/scripts/scan.py`
 
 شمارهٔ قاعده‌های قبلی رو عوض نکن. تازه‌ها می‌رن آخر گروه خودشون.
 
