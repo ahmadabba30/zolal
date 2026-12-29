@@ -69,9 +69,10 @@ One test decides every case: **does this element help the user act, decide or fi
 
 ## Report format
 
-Start with the verdict, then only the lists that have something in them.
+Start with the verdict, then only the lists that have something in them. Give each problem its rule code and `file:line`. Mark anything you judged from code alone, without seeing it rendered, as **unconfirmed**. Group repeats of the same fault into a single entry with a count. A check you skipped is "not checked", never a pass.
 
-- **Fixed:** rule code, screen, before → after
+- **Fixed:** rule code, `file:line`, before → after
+- **Found:** for an audit, the problem and its fix, worst first: what blocks the task, then what slows it, then polish
 - **Kept on purpose:** what, and why
 - **Needs you:** missing facts, unverified claims, changes that alter a flow
 - **Not checked:** states, sizes or devices you could not reach

@@ -1,6 +1,6 @@
 # Zolal
 
-A UI cleanup skill built for Persian and right-to-left products. It removes the AI-generated look from an interface, then fixes what most cleanup tools never check: mirrored layouts, digits, toman and rial, Jalali dates, half-spaces and mixed-direction text.
+A UI cleanup skill built for Persian and right-to-left products. It removes the AI-generated look from an interface, then fixes the Persian side: layout direction, digits, toman and rial, Jalali dates, inputs that reject Persian digits, search that misses Arabic letters, half-spaces and ezafe spelling.
 
 It works on left-to-right interfaces too, in Claude Code and other coding agents. *Zolal* (زلال) is Persian for "clear", the way water is clear.
 
@@ -44,7 +44,7 @@ The original is on the right, the cleaned screen on the left.
 
 ## What it covers
 
-74 rules in six groups, 15 of them for Persian and RTL:
+78 rules in six groups, 17 of them for Persian and RTL:
 
 | Code | Group | Examples |
 |---|---|---|
@@ -53,7 +53,7 @@ The original is on the right, the cleaned screen on the left.
 | L | Layout | Boxes in boxes, edges a few pixels off, nested scrolling |
 | I | Identity | Colors, fonts and icons nobody chose |
 | B | Behavior | Loading states, forms, filters lost on refresh |
-| P | Persian and RTL | Direction, digits, toman and rial, Jalali dates, half-spaces |
+| P | Persian and RTL | Direction, digits, toman and rial, Jalali dates, half-spaces, search |
 
 Every rule names the problem and the fix. Most also say how to check it and when to leave it alone. For example:
 
@@ -88,13 +88,13 @@ Each result is a lead, not a verdict. Check it on the screen.
 
 ## Limits
 
-- This is a first release with no automated evals yet
+- There are no automated evals yet
 - A skill advises the agent and guarantees nothing, so review the result
 - The scanner reads text patterns and cannot see layout problems
 
 ## Credits
 
-Many of the rule topics come from [gokhan](https://x.com/gkurttech)'s video series "How to unslop your UI", parts [1](https://x.com/gkurttech/status/2136014514784989589), [2](https://x.com/gkurttech/status/2136422260567314558), [3](https://x.com/gkurttech/status/2137095387035128179), [4](https://x.com/gkurttech/status/2137453999968153607) and [5](https://x.com/gkurttech/status/2137800281685471526). [una/unslop-ui](https://github.com/una/unslop-ui) and [heydamir/unslop](https://github.com/heydamir/unslop) also gave ideas. The Persian and RTL rules, the wording, the checks and the scanner were written for Zolal.
+Many of the rule topics come from [gokhan](https://x.com/gkurttech)'s video series "How to unslop your UI", parts [1](https://x.com/gkurttech/status/2136014514784989589), [2](https://x.com/gkurttech/status/2136422260567314558), [3](https://x.com/gkurttech/status/2137095387035128179), [4](https://x.com/gkurttech/status/2137453999968153607) and [5](https://x.com/gkurttech/status/2137800281685471526). [una/unslop-ui](https://github.com/una/unslop-ui) and [heydamir/unslop](https://github.com/heydamir/unslop) also gave ideas. Version 1.2.0 took more from heydamir/unslop (icons, table cells), [pbakaus/impeccable](https://github.com/pbakaus/impeccable) (letter variants in search), [gwevans/skills](https://github.com/gwevans/skills) (delete links, table wrapping) and [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) (report evidence). The wording, the checks and the scanner were written for Zolal.
 
 ## Contributing and license
 
@@ -106,7 +106,7 @@ Many of the rule topics come from [gokhan](https://x.com/gkurttech)'s video seri
 
 ## فارسی
 
-یه Skill برای UIهای فارسی و RTL. ظاهر «کار AI» رو پاک می‌کنه، بعد می‌ره سراغ چیزایی که بقیه چک نمی‌کنن: جهت صفحه، رقم، تومان و ریال، تاریخ شمسی، نیم‌فاصله و متن قاطی فارسی و انگلیسی.
+یه Skill برای UIهای فارسی و RTL. ظاهر «کار AI» رو پاک می‌کنه، بعد فارسیش رو درست می‌کنه: جهت صفحه، رقم، تومان و ریال، تاریخ شمسی، فیلدی که رقم فارسی قبول نمی‌کنه، جست‌وجویی که «ي» و «ی» رو یکی نمی‌بینه، نیم‌فاصله و هکسره.
 
 برای UI انگلیسی هم کار می‌کنه، تو Claude Code و بقیهٔ ایجنت‌های کدنویس.
 
@@ -146,7 +146,7 @@ npx skills add ahmadabba30/zolal
 
 ### توش چیه؟
 
-۷۴ قاعده تو شش گروه که ۱۵ تاش مخصوص فارسی و RTLه:
+۷۸ قاعده تو شش گروه که ۱۷ تاش مخصوص فارسی و RTLه:
 
 | کد | گروه | نمونه |
 |---|---|---|
@@ -155,7 +155,7 @@ npx skills add ahmadabba30/zolal
 | L | چیدمان | کادر تو کادر، لبه‌های کج، اسکرول تو اسکرول |
 | I | هویت | رنگ و فونتی که کسی انتخابش نکرده |
 | B | رفتار | Loading، فرم، فیلتری که با Refresh می‌پره |
-| P | فارسی و RTL | جهت، رقم، تومان و ریال، تاریخ شمسی، نیم‌فاصله، هکسره |
+| P | فارسی و RTL | جهت، رقم، تومان و ریال، تاریخ شمسی، نیم‌فاصله، هکسره، جست‌وجو |
 
 هر قاعده می‌گه مشکل چیه، چطور درستش کنی و بیشترشون می‌گن چطور چکش کنی و کجا دست نزنی. مثلاً:
 
@@ -194,13 +194,13 @@ python3 skills/zolal/scripts/scan.py src/
 
 ### محدودیت‌ها
 
-- نسخهٔ اوله و هنوز مجموعهٔ تست خودکار نداره
+- هنوز مجموعهٔ تست خودکار نداره
 - اسکیل برای ایجنت حکم توصیه رو داره، تضمین نیست. خروجی رو خودت هم نگاه کن
 - اسکنر فقط الگوهای متنی رو می‌بینه و ایرادهای چیدمان رو نمی‌فهمه
 
 ### منبع
 
-خیلی از موضوع قاعده‌ها از سری ویدیویی «How to unslop your UI» کار [gokhan](https://x.com/gkurttech) میاد. از [una/unslop-ui](https://github.com/una/unslop-ui) و [heydamir/unslop](https://github.com/heydamir/unslop) هم ایده گرفتم. قاعده‌های فارسی و RTL، متن‌ها، روش‌های چک و اسکنر برای زلال نوشته شدن.
+خیلی از موضوع قاعده‌ها از سری ویدیویی «How to unslop your UI» کار [gokhan](https://x.com/gkurttech) میاد. از [una/unslop-ui](https://github.com/una/unslop-ui) و [heydamir/unslop](https://github.com/heydamir/unslop) هم ایده گرفتم. تو نسخهٔ ۱٫۲ از چند جای دیگه هم ایده اومد: آیکون و سلول جدول از heydamir/unslop، حروف عربی تو جست‌وجو از [pbakaus/impeccable](https://github.com/pbakaus/impeccable)، لینک حذف و شکستن متن جدول از [gwevans/skills](https://github.com/gwevans/skills) و مدرک گزارش از [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything). متن‌ها، روش‌های چک و اسکنر برای زلال نوشته شدن.
 
 ### مشارکت و لایسنس
 

@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.2.0 (2026-12-29)
+
+- Four new rules: table values that wrap (L14), red delete links (B17), `dir="auto"` on table cells (P16), search across ی/ي, ک/ك and the half-space (P17)
+- A table of which icons flip in RTL and which stay
+- Reports now give `file:line`, mark what was not seen on screen, and never count a skipped check as a pass
+- The scanner finds `dir="auto"` on table cells
+- README no longer says other tools skip RTL, because some cover parts of it. New sources credited
+
 ## 1.1.0 (2026-12-29)
 
 - Three new rules: decorative characters (W11), screens that do not match each other (L13), scrollbars (B16)

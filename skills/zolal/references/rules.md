@@ -1,6 +1,6 @@
 # Rules
 
-Cite rules by code, for example C3 or W5. Fix groups in this order: C, W, L, I, B. Persian and RTL rules are P1 to P15 in `rtl-fa.md`.
+Cite rules by code, for example C3 or W5. Fix groups in this order: C, W, L, I, B. Persian and RTL rules are P1 to P17 in `rtl-fa.md`.
 
 An exception applies only if you can say which one and why.
 
@@ -57,6 +57,7 @@ Order comes from distance and edges, not from more boxes.
 | L11 | Scroll inside scroll, or a panel that scrolls both ways | Let the page scroll. If a panel must, use one axis and show a cut-off item at the edge | Scroll with the pointer over every panel | Chat, logs, code, wide tables |
 | L12 | A phone screen that is the desktop squeezed | Decide what the phone user needs first, then hide, move or pin the rest | Do the main task with one thumb at 375 | |
 | L13 | Screens that could come from different apps: titles, row heights, button shapes, capitals | Settle each one once and apply it to every screen | Put the main screens side by side in one image | A separate product, such as an admin area |
+| L14 | Name, date, amount or status that breaks onto a second line in a table cell | Let that column grow, or cut the text and show all of it on focus or tap. One flexible column takes the spare width | Fill the table with the longest real values at 1024 wide | Notes and descriptions |
 
 ## I. Identity
 
@@ -97,6 +98,7 @@ What a screenshot does not show.
 | B14 | Risky action with no warning of its effect, or a bare "Are you sure?" | Say what will happen and to how many items. Offer undo when it is possible | Read the button and dialog without the page behind them | Low-cost actions that can be undone |
 | B15 | State shown by color alone | Add text or a shape | View the screen in grayscale | |
 | B16 | Heavy default scrollbar that pushes the content when it appears | `scrollbar-width: thin` and `scrollbar-gutter: stable` | Switch between a short page and a long one | Never hide it where people need to know there is more |
+| B17 | Red delete link on every row | Neutral in the list, red only on the step that confirms | Blur the screen. If a red column stands out, it reads as a list of errors | A screen whose only purpose is deleting |
 
 ## When rules collide
 
