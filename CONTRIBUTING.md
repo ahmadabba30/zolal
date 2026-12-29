@@ -1,10 +1,35 @@
+# Contributing
+
+Found a problem or have a new rule? Open an issue in English or Persian.
+
+## New rules
+
+Each rule needs:
+
+1. **Tell:** what you see on the screen
+2. **Fix:** exactly what to change
+3. **Check:** how to confirm it is fixed
+4. **Exception:** where the rule should not apply, if anywhere
+
+Add before and after screenshots. A rule that is only taste and cannot be checked will not be added.
+
+## Where things live
+
+- General rules: `skills/zolal/references/rules.md`
+- Persian and RTL rules: `skills/zolal/references/rtl-fa.md`
+- Scanner patterns: `skills/zolal/scripts/scan.py`
+
+Append new rules to the end of their group. Never renumber existing ones.
+
+---
+
 <div dir="rtl">
 
-# مشارکت
+## فارسی
 
 قاعدهٔ تازه یا ایراد داری؟ Issue بزن. فارسی و انگلیسی هر دو خوبه.
 
-## قاعدهٔ تازه
+### قاعدهٔ تازه
 
 هر قاعده این چهار تا رو لازم داره:
 
@@ -15,7 +40,7 @@
 
 یه اسکرین‌شات قبل و بعد هم بذار. قاعده‌ای که فقط سلیقه‌ست و نمی‌شه چکش کرد، اضافه نمی‌شه.
 
-## جای فایل‌ها
+### جای فایل‌ها
 
 - قاعده‌های عمومی: `skills/zolal/references/rules.md`
 - قاعده‌های فارسی و RTL: `skills/zolal/references/rtl-fa.md`
@@ -24,7 +49,3 @@
 شمارهٔ قاعده‌های قبلی رو عوض نکن. تازه‌ها می‌رن آخر گروه خودشون.
 
 </div>
-
-## English
-
-Open an issue in Persian or English. A new rule needs a tell, a fix, a way to check it, and an exception if there is one. Add before and after screenshots. Append new rules to the end of their group and never renumber old ones.

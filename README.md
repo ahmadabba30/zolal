@@ -1,14 +1,108 @@
+# Zolal
+
+A skill for Claude Code and other coding agents that removes the AI-generated look from interfaces and keeps it out. It also covers Persian and right-to-left layouts in depth. *Zolal* (زلال) is Persian for "clear", the way water is clear.
+
+[توضیحات فارسی](#فارسی)
+
+![A Persian repair shop screen losing its gradients, emoji, badges and slogans step by step](assets/demo.gif)
+
+## Install
+
+**Claude Code, as a plugin**
+
+```
+/plugin marketplace add ahmadabba30/zolal
+/plugin install zolal@zolal-marketplace
+```
+
+**Other agents**
+
+```bash
+npx skills add ahmadabba30/zolal
+```
+
+**By hand:** copy `skills/zolal` into your project's `.claude/skills/` folder.
+
+## Use
+
+Ask in your own words, in English or Persian:
+
+- "Clean this screen with zolal"
+- "Audit only, do not edit"
+- "Build this dashboard, then check it with zolal"
+- "Fix only the copy"
+
+With the plugin installed, you can also call it directly with `/zolal:zolal`.
+
+## Before and after
+
+The original is on the right, the cleaned screen on the left.
+
+![The same screen after and before cleanup](assets/before-after.png)
+
+## What it covers
+
+71 rules in six groups:
+
+| Code | Group | Examples |
+|---|---|---|
+| C | Clutter | Gradients, emoji as icons, a badge on every row, colored edge stripes |
+| W | Words | Slogans, "Oops!", vague buttons, invented numbers |
+| L | Layout | Boxes in boxes, edges a few pixels off, nested scrolling |
+| I | Identity | Colors, fonts and icons nobody chose |
+| B | Behavior | Loading states, forms, filters lost on refresh |
+| P | Persian and RTL | Direction, digits, toman and rial, Jalali dates, half-spaces |
+
+Every rule names the problem and the fix. Most also say how to check it and when to leave it alone. For example:
+
+> **C5** Badge on every row. Mark the exception only. If more than a third of rows have it, it is not an exception.
+
+- [All general rules](skills/zolal/references/rules.md)
+- [Persian and RTL rules](skills/zolal/references/rtl-fa.md)
+
+## How it works
+
+1. Looks at the screen on desktop and mobile, including empty and error states
+2. Lists problems by rule code
+3. Deletes first, then fixes words, hierarchy, layout, color and behavior
+4. Checks again and reports what changed, what stayed on purpose and what needs your decision
+
+## What it leaves alone
+
+- Choices made by you or your brand
+- Features, links and fields
+- Form labels, `alt` text and focus rings
+- Claims with no known source. It lists them for you instead of deleting them
+
+## Scanner
+
+`scan.py` points to likely spots in code. It only reads files and needs nothing but Python 3.
+
+```bash
+python3 skills/zolal/scripts/scan.py src/
+```
+
+Each result is a lead, not a verdict. Check it on the screen.
+
+## Limits
+
+- This is a first release with no automated evals yet
+- A skill advises the agent and guarantees nothing, so review the result
+- The scanner reads text patterns and cannot see layout problems
+
+## Contributing and license
+
+[Contributing](CONTRIBUTING.md), [changelog](CHANGELOG.md), [MIT license](LICENSE)
+
+---
+
 <div dir="rtl">
 
-# زلال
+## فارسی
 
 یه Skill برای Claude Code و بقیهٔ ایجنت‌های کدنویس که نمی‌ذاره UIت شبیه کار AI بشه. فارسی و RTL هم حالیشه.
 
-[English](#english)
-
-![صفحه‌ای که قدم‌به‌قدم تمیز می‌شه](assets/demo.gif)
-
-## نصب
+### نصب
 
 **به‌صورت پلاگین تو Claude Code:**
 
@@ -33,7 +127,7 @@ npx skills add ahmadabba30/zolal
 
 **دستی:** پوشهٔ <code dir="ltr">skills/zolal</code> رو بنداز تو <code dir="ltr">.claude/skills/</code> پروژه‌ت.
 
-## چی بهش بگم؟
+### چی بهش بگم؟
 
 - «این صفحه رو زلال کن»
 - «فقط چکش کن، به چیزی دست نزن»
@@ -42,11 +136,7 @@ npx skills add ahmadabba30/zolal
 
 اگه پلاگینش رو نصب کردی، با <code dir="ltr">/zolal:zolal</code> هم مستقیم صداش می‌زنی.
 
-## قبل و بعد
-
-![یک صفحه، بعد و قبل از زلال](assets/before-after.png)
-
-## توش چیه؟
+### توش چیه؟
 
 ۷۱ قاعده تو شش گروه:
 
@@ -66,21 +156,21 @@ npx skills add ahmadabba30/zolal
 - [همهٔ قاعده‌ها](skills/zolal/references/rules.md)
 - [قاعده‌های فارسی و RTL](skills/zolal/references/rtl-fa.md)
 
-## چطور کار می‌کنه؟
+### چطور کار می‌کنه؟
 
 1. صفحه رو تو موبایل و دسکتاپ نگاه می‌کنه، با حالت خالی و خطا
 2. ایرادها رو با کد قاعده فهرست می‌کنه
 3. اول حذف می‌کنه، بعد متن، سلسله‌مراتب، چیدمان، رنگ و رفتار
 4. دوباره چک می‌کنه و گزارش می‌ده: چی عوض شد، چی عمداً موند، چی رو تو باید تصمیم بگیری
 
-## به چی دست نمی‌زنه؟
+### به چی دست نمی‌زنه؟
 
 - چیزی که خودت یا برندت انتخاب کرده
 - قابلیت‌ها، لینک‌ها و فیلدها
 - برچسب فرم، متن `alt` و حلقهٔ Focus
 - آماری که منبعش معلوم نیست. حذفش نمی‌کنه، ازت می‌پرسه
 
-## اسکنر
+### اسکنر
 
 جاهای مشکوک کد رو نشون می‌ده. فقط می‌خونه، چیزی رو عوض نمی‌کنه و جز Python 3 چیزی لازم نداره:
 
@@ -94,47 +184,14 @@ python3 skills/zolal/scripts/scan.py src/
 
 هر نتیجه یه سرنخه، نه حکم. خودت هم صفحه رو ببین.
 
-## محدودیت‌ها
+### محدودیت‌ها
 
 - نسخهٔ اوله و هنوز مجموعهٔ تست خودکار نداره
 - اسکیل برای ایجنت حکم توصیه رو داره، تضمین نیست. خروجی رو خودت هم نگاه کن
 - اسکنر فقط الگوهای متنی رو می‌بینه و ایرادهای چیدمان رو نمی‌فهمه
 
-## مشارکت و لایسنس
+### مشارکت و لایسنس
 
 [راهنمای مشارکت](CONTRIBUTING.md)، [تغییرات](CHANGELOG.md)، لایسنس [MIT](LICENSE)
 
 </div>
-
----
-
-## English
-
-Zolal ("clear" in Persian) is a skill for coding agents that removes the AI-generated look from interfaces and keeps it out. It has 71 rules in six groups, 15 of them for Persian and RTL.
-
-**Install in Claude Code**
-
-```
-/plugin marketplace add ahmadabba30/zolal
-/plugin install zolal@zolal-marketplace
-```
-
-**Other agents**
-
-```bash
-npx skills add ahmadabba30/zolal
-```
-
-**Use it**
-
-- "Clean this screen with zolal"
-- "Audit only, do not edit"
-- "Fix only the copy"
-
-It looks at the screen, lists problems by rule code, deletes before it restyles, then checks again and reports. It leaves alone brand choices, features, links, form labels, alt text and focus styles. Claims with no known source are listed for you, not deleted.
-
-`scan.py` finds likely spots in code. It only reads files and needs nothing but Python 3.
-
-**Limits:** this is a first release with no automated evals yet. A skill advises the agent and guarantees nothing, so review the result.
-
-MIT licensed. See [CONTRIBUTING.md](CONTRIBUTING.md).
