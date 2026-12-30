@@ -1,7 +1,7 @@
 {
   "name": "zolal",
   "description": "Persian (Farsi) and RTL UI cleanup skill: removes the AI-generated look, then fixes right-to-left layout, digits, dates and Persian text",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "author": {
     "name": "Ahmad",
     "url": "https://github.com/ahmadabba30"

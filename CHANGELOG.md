@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.4.0 (2026-12-30)
+
+- New rule: dropdown arrow stuck to the edge or on top of the text in RTL (P18), with tested CSS for native selects and custom dropdowns
+- The scanner finds backgrounds fixed to the right in RTL files
+
 ## 1.3.0 (2026-12-29)
 
 - The skill is now called `zolal-persian-rtl`, so it turns up in searches for Persian and RTL. With the plugin, call it with `/zolal:zolal-persian-rtl`. The repo, the plugin name and the install commands are the same

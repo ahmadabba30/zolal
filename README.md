@@ -44,7 +44,7 @@ The original is on the right, the cleaned screen on the left.
 
 ## What it covers
 
-78 rules in six groups, 17 of them for Persian and RTL:
+79 rules in six groups, 18 of them for Persian and RTL:
 
 | Code | Group | Examples |
 |---|---|---|
@@ -53,7 +53,7 @@ The original is on the right, the cleaned screen on the left.
 | L | Layout | Boxes in boxes, edges a few pixels off, nested scrolling |
 | I | Identity | Colors, fonts and icons nobody chose |
 | B | Behavior | Loading states, forms, filters lost on refresh |
-| P | Persian and RTL | Direction, digits, toman and rial, Jalali dates, half-spaces, search |
+| P | Persian and RTL | Direction, digits, toman and rial, Jalali dates, half-spaces, search, dropdown arrows |
 
 Every rule names the problem and the fix. Most also say how to check it and when to leave it alone. For example:
 
@@ -148,7 +148,7 @@ npx skills add ahmadabba30/zolal
 
 ### توش چیه؟
 
-۷۸ قاعده تو شش گروه که ۱۷ تاش مخصوص فارسی و RTLه:
+۷۹ قاعده تو شش گروه که ۱۸ تاش مخصوص فارسی و RTLه:
 
 | کد | گروه | نمونه |
 |---|---|---|
@@ -157,7 +157,7 @@ npx skills add ahmadabba30/zolal
 | L | چیدمان | کادر تو کادر، لبه‌های کج، اسکرول تو اسکرول |
 | I | هویت | رنگ و فونتی که کسی انتخابش نکرده |
 | B | رفتار | Loading، فرم، فیلتری که با Refresh می‌پره |
-| P | فارسی و RTL | جهت، رقم، تومان و ریال، تاریخ شمسی، نیم‌فاصله، هکسره، جست‌وجو |
+| P | فارسی و RTL | جهت، رقم، تومان و ریال، تاریخ شمسی، نیم‌فاصله، هکسره، جست‌وجو، فلش دراپ‌داون |
 
 هر قاعده می‌گه مشکل چیه، چطور درستش کنی و بیشترشون می‌گن چطور چکش کنی و کجا دست نزنی. مثلاً:
 

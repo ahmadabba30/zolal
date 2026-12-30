@@ -1,6 +1,6 @@
 # Rules
 
-Cite rules by code, for example C3 or W5. Fix groups in this order: C, W, L, I, B. Persian and RTL rules are P1 to P17 in `rtl-fa.md`.
+Cite rules by code, for example C3 or W5. Fix groups in this order: C, W, L, I, B. Persian and RTL rules are P1 to P18 in `rtl-fa.md`.
 
 An exception applies only if you can say which one and why.
 

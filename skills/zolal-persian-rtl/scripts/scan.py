@@ -32,6 +32,7 @@ RULES = [
     ("P2", "physical side in RTL file", r"(?:margin|padding)-(?:left|right)\s*:|text-align\s*:\s*(?:left|right)|(?<![\w-])(?:ml|mr|pl|pr)-(?:\d|\[)|\btext-(?:left|right)\b"),
     ("P4", "letter spacing in RTL file", r"letter-spacing\s*:\s*-?(?:0?\.\d*[1-9]|[1-9])|\btracking-(?!normal)\w+"),
     ("P16", "dir=auto on a table cell", r"<t[dh]\b[^>]*\bdir=[\"']auto"),
+    ("P18", "background fixed to the right", r"background(?:-position)?\s*:[^;]*\bright\b|\bbg-right\b"),
     ("P11", "Arabic ي or ك, or Arabic digits", r"[يك٤٥٦]"),
 ]
 RULES = [(n, label, re.compile(p, re.I)) for n, label, p in RULES]

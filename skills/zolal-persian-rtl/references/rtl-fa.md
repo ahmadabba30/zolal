@@ -21,6 +21,7 @@ Work in this order: direction, then text and numbers, then the groups in `rules.
 | P15 | Ezafe written as ه: «کتابه من» | «کتابِ من» or «کتاب من». The ه ending is only for casual «است»: «این کتابه» | Replace the ه with «است». If the sentence breaks, it is wrong |
 | P16 | Column edges that jump because `dir="auto"` sits on the table cell or block | Keep the direction of the cell and wrap only its content: `<td><bdi>…</bdi></td>` | Put a Latin name between two Persian names and look at the edge |
 | P17 | Search that misses a word because of its spelling | Compare folded copies: ي as ی, ك as ک, and one treatment of the half-space on both sides. Store and show what the user typed | Search for علی typed with an Arabic keyboard, then for «کتابها» when the data says «کتاب‌ها» |
+| P18 | Dropdown arrow stuck to the left edge, or sitting on top of the text | The arrow goes on the end side with the same inset as the text, and the text keeps room for it. Code under "Dropdown arrow" | Open every select and dropdown with the longest option chosen, in RTL and LTR |
 
 C3 applies here too: in RTL the stripe sits on the right, as `border-inline-start`.
 
@@ -34,6 +35,30 @@ C3 applies here too: in RTL the stripe sits on the right, as `border-inline-star
 | Progress and slider fill | Logos, and icons that contain letters or digits |
 
 If the icon set already ships an RTL version, use it. Otherwise flip only the icon, `[dir="rtl"] .icon-flip { transform: scaleX(-1) }`, never its container. Do not do both, or it flips back.
+
+## Dropdown arrow
+
+Three causes, all common after a switch to RTL:
+
+- A plain `<select>` with padding. The browser draws its own arrow at the edge and ignores the padding.
+- An arrow set as a background on the `right`. `background-position` does not follow the direction, so the arrow lands on the Persian text.
+- An arrow placed with `left` or `right` instead of a logical side.
+
+```css
+/* native select */
+select {
+  appearance: none;
+  padding-inline: 16px 44px;
+  background: url("chevron.svg") no-repeat right 16px center / 20px;
+}
+[dir="rtl"] select { background-position: left 16px center; }
+
+/* custom dropdown */
+.trigger { position: relative; padding-inline: 16px 44px; }
+.trigger .icon { position: absolute; inset-inline-end: 16px; }
+```
+
+A down arrow is never flipped. Use the project's own spacing in place of 16 and 44.
 
 ## Formats
 
@@ -65,6 +90,7 @@ Words that sell instead of explain: بی‌نظیر، هوشمندترین، ت�
 ## Checklist
 
 - [ ] No physical left or right left in styles, and arrows checked one by one
+- [ ] Dropdown arrows sit on the end side, away from the edge and the text
 - [ ] One digit system, one currency unit, one calendar
 - [ ] Inputs accept all three digit forms
 - [ ] Letter spacing is 0, and nothing clips at 200% zoom
