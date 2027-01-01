@@ -13,7 +13,7 @@ Work in this order: direction, then text and numbers, then the groups in `rules.
 | P7 | Mixed Persian and Latin lines out of order | `<bdi>` around Latin words, codes and user-typed names | Test a sentence that ends in a Latin word and a period |
 | P8 | Gregorian dates for users in Iran | `Intl.DateTimeFormat("fa-IR-u-ca-persian")`, week from Saturday | Check date pickers too, not only text |
 | P9 | Toman and rial mixed | One unit on every screen. Confirm which one the database stores | A mix-up is a tenfold error, so test one real payment |
-| P10 | Inputs that reject Persian digits | Accept Persian, Arabic and Latin digits, then normalize. Email, phone, card and code fields stay `dir="ltr"` | Type a phone number with a Persian keyboard |
+| P10 | Inputs that reject Persian digits | Accept Persian, Arabic and Latin digits, then normalize. Use `type="text" inputmode="numeric"` with `pattern="[0-9۰-۹٠-٩]{11}"`, not `type="number"`. Email, phone, card and code fields stay `dir="ltr"` | Type a phone number with a Persian keyboard |
 | P11 | Missing half-space, Arabic ي and ك, Latin , and ? | می‌شود، کتاب‌ها، ی، ک، «»، ؟ | Search the strings |
 | P12 | System font fallback, or Latin line height | Load a typeface designed for Persian, in every weight you use. Body 1.7 to 1.9, headings 1.3 to 1.5, body 16px or more | Look for clipped dots and a change of typeface mid-line |
 | P13 | Translated or bureaucratic Persian | Write what a Persian speaker would say. No می‌باشد، جهتِ، در راستای | Read it aloud to someone |

@@ -99,6 +99,22 @@ What a screenshot does not show.
 | B15 | State shown by color alone | Add text or a shape | View the screen in grayscale | |
 | B16 | Heavy default scrollbar that pushes the content when it appears | `scrollbar-width: thin` and `scrollbar-gutter: stable` | Switch between a short page and a long one | Never hide it where people need to know there is more |
 | B17 | Red delete link on every row | Neutral in the list, red only on the step that confirms | Blur the screen. If a red column stands out, it reads as a list of errors | A screen whose only purpose is deleting |
+| B18 | Fields already red, or already marked correct, before anyone has typed | Style with `:user-invalid` and `:user-valid`, not `:invalid` and `:valid`. Code below | Open the form and touch nothing, type half a value, leave the field, then submit it empty | A saved draft or a server error that is known to be wrong |
+
+### Form validation
+
+```css
+.error { display: none; }
+.field :user-invalid { border-color: var(--danger); }
+.field:has(:user-invalid) .error { display: block; }
+```
+
+- Let the browser do the checking: `required`, `type`, `pattern`, `minlength`. Without a constraint the selectors never match.
+- The message says what to change. A red border alone is not enough (B15).
+- Use `:user-valid` only where a confirmation helps, such as a free username. Green on every field is noise.
+- This changes only what people see. In script, set `aria-invalid` and connect the message to the field at the same moment.
+- If a form library already tracks touched fields, use its state and do not run both.
+- Persian digits: see P10 in `rtl-fa.md`, or a correct number turns red.
 
 ## When rules collide
 

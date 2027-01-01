@@ -26,6 +26,7 @@ RULES = [
     ("C8", "decorative number", r">\s*0[1-9]\s*(?:/|\.|//)?\s*<|padStart\(\s*2\s*,"),
     ("C9", "grid or dot background", r"1px\s*,\s*transparent\s+(?:1px|0)|\bbg-(?:grid|dot)-"),
     ("I2", "default beige or clay", r"#(?:F4F1EA|FAF7F2|F5F0E8|FDFBF7|D97757)\b"),
+    ("B18", "error style before the user acts", r":invalid\b|(?<![\w-])invalid:(?:border|text|bg|ring|outline)"),
     ("B8", "success toast", r"\btoast\.success\("),
     ("W7", "separator characters", r"\S\s[·•|]\s[^\s|]+[^<>{}()=;]*<"),
     ("W1", "greeting title", r"Welcome back|خوش (?:برگشت|آمد)ی"),

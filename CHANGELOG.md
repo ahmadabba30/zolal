@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.5.0 (2027-01-01)
+
+- New rule: no error or success color on a field before the user has dealt with it, using `:user-invalid` and `:user-valid` (B18)
+- Number fields: a `pattern` that accepts Persian and Arabic digits (P10)
+- The scanner finds `:invalid` styles
+
 ## 1.4.0 (2026-12-30)
 
 - New rule: dropdown arrow stuck to the edge or on top of the text in RTL (P18), with tested CSS for native selects and custom dropdowns

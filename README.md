@@ -44,7 +44,7 @@ The original is on the right, the cleaned screen on the left.
 
 ## What it covers
 
-79 rules in six groups, 18 of them for Persian and RTL:
+80 rules in six groups, 18 of them for Persian and RTL:
 
 | Code | Group | Examples |
 |---|---|---|
@@ -52,7 +52,7 @@ The original is on the right, the cleaned screen on the left.
 | W | Words | Slogans, "Oops!", vague buttons, invented numbers |
 | L | Layout | Boxes in boxes, edges a few pixels off, nested scrolling |
 | I | Identity | Colors, fonts and icons nobody chose |
-| B | Behavior | Loading states, forms, filters lost on refresh |
+| B | Behavior | Loading states, form validation, filters lost on refresh |
 | P | Persian and RTL | Direction, digits, toman and rial, Jalali dates, half-spaces, search, dropdown arrows |
 
 Every rule names the problem and the fix. Most also say how to check it and when to leave it alone. For example:
@@ -148,7 +148,7 @@ npx skills add ahmadabba30/zolal
 
 ### توش چیه؟
 
-۷۹ قاعده تو شش گروه که ۱۸ تاش مخصوص فارسی و RTLه:
+۸۰ قاعده تو شش گروه که ۱۸ تاش مخصوص فارسی و RTLه:
 
 | کد | گروه | نمونه |
 |---|---|---|
